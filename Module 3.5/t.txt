@@ -1,0 +1,2 @@
+//   koli->jersy_no=dhoni->jersy_no;
+//   koli->country=dhoni->country;
