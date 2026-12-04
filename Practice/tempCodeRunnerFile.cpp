@@ -1,0 +1,1 @@
+  int an = lcm(a,b);
